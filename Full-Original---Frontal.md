@@ -1,3 +1,3 @@
-!['Tower of Life' raytracing scene](https://imgur.com/PPW1yxY)
+['Tower of Life' raytracing scene](https://imgur.com/PPW1yxY)
 
 As can be seen, this scene is really just a clusterfsck.  I've not organized things with any real ideas for an aesthetic layout, or anything.  I just wanted to try my different macros & objects all in one setting.  This does, at least, showcase _most_ of the objects that I've worked with so far in this scene, so it's worth putting here, I suppose.
